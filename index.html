@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquivo Central: Meme 67 & Outras Anomalias</title>
+    <style>
+        :root {
+            --neon-green: #00ff41;
+            --dark-bg: #050505;
+            --cyber-blue: #00f2ff;
+            --alert-red: #ff003c;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--neon-green);
+            overflow-x: hidden;
+        }
+
+        /* Efeito de Chuva Digital (Matrix Rain) */
+        #canvas-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.3;
+        }
+
+        /* Layout Principal */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        header {
+            text-align: center;
+            border: 2px solid var(--neon-green);
+            padding: 30px;
+            margin-bottom: 50px;
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.2);
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        h1 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px var(--alert-red);
+        }
+
+        .status-bar {
+            font-size: 0.8rem;
+            color: var(--cyber-blue);
+            margin-bottom: 20px;
+        }
+
+        /* Seção do Meme 67 */
+        .meme-focus {
+            background: rgba(10, 10, 10, 0.9);
+            border-left: 5px solid var(--alert-red);
+            padding: 40px;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .meme-focus::before {
+            content: "TOP SECRET";
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            background: var(--alert-red);
+            color: white;
+            padding: 2px 10px;
+            font-weight: bold;
+        }
+
+        .glitch {
+            font-weight: bold;
+            color: #fff;
+            animation: glitch-anim 0.5s infinite alternate;
+        }
+
+        @keyframes glitch-anim {
+            from { text-shadow: 2px 0 var(--alert-red); }
+            to { text-shadow: -2px 0 var(--cyber-blue); }
+        }
+
+        /* Galeria de Outros Memes */
+        .grid-memes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            border: 1px solid var(--neon-green);
+            padding: 20px;
+            transition: all 0.3s ease;
+            background: rgba(20, 20, 20, 0.7);
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background: var(--neon-green);
+            color: #000;
+            box-shadow: 0 0 30px var(--neon-green);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            border-bottom: 1px solid currentColor;
+            padding-bottom: 5px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 100px;
+            padding: 20px;
+            font-size: 0.7rem;
+            opacity: 0.5;
+        }
+
+        .btn-interact {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: 1px solid var(--neon-green);
+            color: var(--neon-green);
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .btn-interact:hover {
+            background: var(--neon-green);
+            color: #000;
+        }
+
+    </style>
+</head>
+<body>
+
+    <canvas id="canvas-container"></canvas>
+
+    <div class="container">
+        <header>
+            <div class="status-bar">SISTEMA OPERACIONAL: MEME-OS v.6.7 | ACESSO GARANTIDO</div>
+            <h1>ARQUIVO <span class="glitch">67</span></h1>
+            <p>Explorando as camadas mais profundas da internet futurista.</p>
+        </header>
+
+        <section class="meme-focus">
+            <h2>Dossiê: O Fenômeno 67</h2>
+            <br>
+            <p>O <strong>Meme 67</strong> é uma anomalia digital detectada originalmente nos servidores da Web 4.0. Diferente dos memes convencionais de entretenimento, o 67 opera em uma frequência de ironia pós-moderna que desafia a compreensão lógica imediata.</p>
+            <br>
+            <p>Características do Objeto:</p>
+            <ul>
+                <li><strong>Origem:</strong> Desconhecida (Possivelmente gerado por uma IA em loop).</li>
+                <li><strong>Sintomas:</strong> Riso involuntário seguido de confusão existencial.</li>
+                <li><strong>Propagação:</strong> Via redes neurais e bio-links.</li>
+            </ul>
+            <br>
+            <p>Muitos dizem que o "67" não é apenas um número, mas a contagem regressiva para o próximo grande reset da cultura pop.</p>
+            <div class="btn-interact" onclick="alert('ERRO: Conteúdo Criptografado')">DESCRIPTOGRAFAR DADOS</div>
+        </section>
+
+        <h2 style="margin-bottom: 30px; color: var(--cyber-blue);">OUTRAS ENTIDADES DETECTADAS</h2>
+
+        <div class="grid-memes">
+            <div class="card">
+                <h3>Skibidi Sigma</h3>
+                <p>A evolução máxima da linguagem alpha. Integrado ao sistema nervoso das novas gerações.</p>
+            </div>
+
+            <div class="card">
+                <h3>GigaChad 2077</h3>
+                <p>Versão cibernética do arquétipo de perfeição física. Seus músculos são feitos de grafeno e ironia.</p>
+            </div>
+
+            <div class="card">
+                <h3>Doge Quântico</h3>
+                <p>Ele existe em todos os estados de "Much Wow" e "Such Space" simultaneamente até ser observado.</p>
+            </div>
+
+            <div class="card">
+                <h3>Juan: O Cavalo Espacial</h3>
+                <p>Ainda na sacada, mas agora em uma estação orbital em Saturno. Ele observa o vazio.</p>
+            </div>
+
+            <div class="card">
+                <h3>Nyan Cat: Velocidade Luz</h3>
+                <p>Deixando rastros de arco-íris em buracos de minhoca pelo universo conhecido.</p>
+            </div>
+
+            <div class="card">
+                <h3>Stonks Galáctico</h3>
+                <p>Quando o mercado de ações de Marte sobe 0.0001%. O lucro é inevitável.</p>
+            </div>
+        </div>
+
+        <footer>
+            PROPRIEDADE DA FUNDAÇÃO DE PRESERVAÇÃO DE MEMES &copy; 2026 - TODOS OS BYTES RESERVADOS
+        </footer>
+    </div>
+
+    <script>
+        // Script para a Chuva Matrix
+        const canvas = document.getElementById('canvas-container');
+        const ctx = canvas.getContext('2d');
+
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        const characters = "0167X$#@%&*ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        const fontSize = 16;
+        const columns = canvas.width / fontSize;
+        const drops = [];
+
+        for (let i = 0; i < columns; i++) {
+            drops[i] = 1;
+        }
+
+        function draw() {
+            ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.fillStyle = "#00ff41";
+            ctx.font = fontSize + "px monospace";
+
+            for (let i = 0; i < drops.length; i++) {
+                const text = characters.charAt(Math.floor(Math.random() * characters.length));
+                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                    drops[i] = 0;
+                }
+                drops[i]++;
+            }
+        }
+
+        setInterval(draw, 33);
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+    </script>
+</body>
+</html>
